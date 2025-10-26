@@ -3,9 +3,9 @@
 
 ## 👤 Información del alumno
 
-- Nombre:
-- Matrícula:
-- Fecha:
+- Nombre: Ashley Janeth Uresti Martinez
+- Matrícula: s25025286
+- Fecha: 25 / 10 / 2025
 
 ## 🎯 Objetivos
 

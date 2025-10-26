@@ -16,11 +16,15 @@ El más grande es 27
 ## Contesta las siguientes preguntas
 
 1. Modifique su solución para usar tres declaraciones cin separadas en lugar de una. Escribe un mensaje separado para cada cin.
+![imagen](e1-evidencia-1.png)
 
 2. ¿Importa si se usa < o <= al hacer comparaciones para determinar el número entero más pequeño? ¿Cuál usaste y por qué?
+En este ejercicio no importa mucho si se usa "<=" o solo "<", ya que se pide ingresar enteros distintos, y se use cuál se use, en ambos casos se actualiza el valor de "menor". Usé "<" porque me pareció más práctico.
 
 3. En el programa, probablemente usó una variable double o float para almacenar el promedio. Cambie el tipo de esa variable a entero. ¿El resultado es diferente de lo que observó anteriormente?
+Sí es diferente, ya que con "int" se pierden los decimales, mientras que float y double lo muestran completo.
 
 ## ✅ Resultado
 
 (Añadir captura de pantalla del resultado de la ejecución)
+![imagen](e1-evidencia-2.png)
